@@ -1,0 +1,6 @@
+{
+  "name": "Weather Intelligence",
+  "description": "A modern and responsive Weather Intelligence application that allows searching for cities and viewing detailed current conditions and 7-day weather forecasts using the public Open-Meteo APIs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
